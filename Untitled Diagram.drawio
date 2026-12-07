@@ -1,0 +1,28 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="Kd3Dr_tb5Z9LaUSelzGX">
+    <mxGraphModel dx="883" dy="887" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="iFkR8pbtn09mI8D3qWSD-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=22;fontColor=#1B1F24;fillColor=#EEF4FF;" value="tugatish" vertex="1">
+          <mxGeometry height="80" width="120" x="270" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="iFkR8pbtn09mI8D3qWSD-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=21;fontColor=#1B1F24;fillColor=#EEF4FF;" value="boshlash" vertex="1">
+          <mxGeometry height="80" width="120" x="270" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="iFkR8pbtn09mI8D3qWSD-3" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;strokeColor=#B9A6F0;strokeWidth=1;fontSize=21;fontColor=#1B1F24;fillColor=#F3EEFF;" value="a" vertex="1">
+          <mxGeometry height="60" width="120" x="270" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="iFkR8pbtn09mI8D3qWSD-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=26;fontColor=#1B1F24;fillColor=#EEF4FF;" value="p=4*a" vertex="1">
+          <mxGeometry height="80" width="190" x="250" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="iFkR8pbtn09mI8D3qWSD-5" edge="1" parent="1" source="iFkR8pbtn09mI8D3qWSD-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0;exitY=1;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="iFkR8pbtn09mI8D3qWSD-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iFkR8pbtn09mI8D3qWSD-6" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;strokeColor=#B9A6F0;strokeWidth=1;fontSize=21;fontColor=#1B1F24;fillColor=#F3EEFF;" value="p" vertex="1">
+          <mxGeometry height="60" width="120" x="270" y="410" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
